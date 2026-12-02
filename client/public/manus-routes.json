@@ -1,0 +1,16 @@
+{
+  "routes": [
+    { "path": "/", "title": "بوابة العمليات — وزارة العدل × قطاع IAA" },
+    { "path": "/login", "title": "تسجيل دخول مركز العمليات" },
+    { "path": "/ministry", "title": "لوحة وزارة العدل" },
+    { "path": "/ministry/tasks", "title": "مهام وزارة العدل" },
+    { "path": "/ministry/reports", "title": "مراجعة تقارير الوزارة" },
+    { "path": "/ministry/finance", "title": "مالية وزارة العدل" },
+    { "path": "/sector", "title": "لوحة قطاع IAA" },
+    { "path": "/sector/tasks", "title": "مهام قطاع IAA" },
+    { "path": "/sector/reports", "title": "تقارير قطاع IAA" },
+    { "path": "/sector/operations", "title": "مركز عمليات IAA" },
+    { "path": "/sector/settings", "title": "ربط Discord" },
+    { "path": "/sector/finance", "title": "مالية قطاع IAA" }
+  ]
+}
